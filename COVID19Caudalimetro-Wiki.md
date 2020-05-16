@@ -1,6 +1,6 @@
 ## Communication protocols
-medical specific: Infinity, Medibus, LUST, PIRDS
-generic: I²C, Modbus, CAN, SPI
+* medical specific: Infinity, Medibus, LUST, PIRDS
+* generic: I²C, Modbus, CAN, SPI
 ### I²C
 Sensirion https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/5_Mass_Flow_Meters/Sensirion_Mass_Flow_Meters_Application_Note_SFM3xxx.pdf
 
