@@ -2,7 +2,9 @@
 
 * [Communication Protocols](https://github.com/covid19elec/COVID19Caudalimetro/wiki/Communication-protocols)
 * [Recopilación de sensores](https://github.com/covid19elec/COVID19Caudalimetro/wiki/Recopilaci%C3%B3n-de-sensores)
-* [Venturi Calculations](https://github.com/covid19elec/COVID19Caudalimetro/wiki/Venturi-calculations)
+* Venturi Calculations 
+   [Spreadsheet](https://docs.google.com/spreadsheets/d/15T2E0_az5z4KQWNToqmD7rcZ1vJXbD5SSi3-eamiD4c/edit#gid=0)
+   [Reesistencia EXE](https://gitlab.com/reesistencia/venturi-calculator)
 
 ### Further information on Ventilators
 * [GitLab Reesistencia](https://gitlab.com/reesistencia)
