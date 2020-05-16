@@ -1,4 +1,4 @@
-Based on information of Telegram Group CV19ElecCaud0321
+Based on information in Telegram Group CV19ElecCaud0321
 
 ### This is a collection of information fragments useful for developing COVID-19-Flowsensors
 
