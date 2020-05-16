@@ -1,4 +1,3 @@
-# Communication protocols 
 for sensors on medical devices: PIRDS, Medibus, LUST, Infinity 
 
 generic: I²C, Modbus
