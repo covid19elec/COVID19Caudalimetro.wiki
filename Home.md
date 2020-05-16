@@ -1,3 +1,5 @@
+Based on information of Telegram Group CV19ElecCaud0321
+
 ### This is a collection of information fragments useful for developing COVID-19-Flowsensors
 
 * [Communication Protocols](https://github.com/covid19elec/COVID19Caudalimetro/wiki/Communication-protocols)
