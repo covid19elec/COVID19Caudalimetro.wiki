@@ -4,10 +4,13 @@ https://docs.google.com/spreadsheets/d/1FhK-96grUi0tqgvJjJg33gtn6dREcwKESvV7rBJT
 
 
 Principios de sensores
-* diferencial de presión:
-** Tubo de Venturi
-- Tubo de Pitot
-- Sensor de orificio variable
+* diferencial de presión
+
+Tubo de Venturi
+
+Tubo de Pitot
+
+Sensor de orificio variable
 
 * Sonido:
 - Caudalimetro de ultrasonido
