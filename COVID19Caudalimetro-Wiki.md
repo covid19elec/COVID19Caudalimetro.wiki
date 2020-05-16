@@ -15,5 +15,5 @@ Sensirion https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Do
 To meet problems of communication errors at longer distances using I²C there can be used a bus extender:
 https://hackaday.io/project/170401-low-cost-ventilator/log/175144-flow-meter-update 
 
-### RS485
+### Modbus
 Modbus http://www.modbus.org/specs.php
